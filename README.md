@@ -1,1 +1,2 @@
-# NYC-Yellow-Taxi-Operations-EDA-
+# NYC-Yellow-Taxi-Operations-EDA
+Analysed 300K+ sampled NYC Yellow Taxi trip records from 2023 to uncover demand patterns, revenue trends and operational inefficiencies. ◦ Performed data cleaning, preprocessing, missing value imputation and outlier treatment to improve data quality. ◦ Conducted EDA on trip frequency, fare distribution, passenger behaviour, payment preferences and vendor pricing. ◦ Performed geospatial analysis using GeoPandas to identify high-demand taxi zones and analyse pickup/drop-off patterns. ◦ Derived actionable business recommendations for fleet allocation, peak-hour dispatching, route optimisation and pricing strategies. ◦ Tools Used: Python, Pandas, NumPy, Matplotlib, Seaborn, GeoPandas, Google Colab
